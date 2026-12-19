@@ -1710,22 +1710,23 @@ function tick() {
         // WHATSAPP SHARING
         // ==============================
 
-        share.onclick = () => {
+ share.onclick = () => {
 
-            let url = "\nhttps://dk-einvites.github.io/kishore-subashree/index.html";
+    const url =
+        "https://dk-einvites.github.io/kishore-subashree-simple/";
 
-            let message =
-                currentLanguage === "ta"
-                    ? "கிஷோர் குமார் & சுபஸ்ரீ திருமண அழைப்பிதழ்\n12 பிப்ரவரி 2027\nஸ்ரீ சேர்ந்தையன் மஹால், சென்னை"
-                    : "Wedding Invitation\nKishore Kumar & Subasri\n12 February 2027\nSri Serndhaiyan Mahal, Chennai";
+    const message =
+        currentLanguage === "ta"
+            ? "கிஷோர் குமார் & சுபஸ்ரீ திருமண அழைப்பிதழ்\n12 பிப்ரவரி 2027\nஸ்ரீ சேர்ந்தையன் மஹால், சென்னை"
+            : "Wedding Invitation\nKishore Kumar & Subasri\n12 February 2027\nSri Serndhaiyan Mahal, Chennai";
 
-            window.open(
-                "https://wa.me/?text=" +
-                encodeURIComponent(message + url),
-                "_blank",
-                "noopener"
-            );
-        };
+    window.open(
+        "https://wa.me/?text=" +
+        encodeURIComponent(message + "\n\n" + url),
+        "_blank",
+        "noopener"
+    );
+};
 
         // ==============================
         // INITIALIZE WEBSITE
