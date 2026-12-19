@@ -1,0 +1,1 @@
+Open index.html locally. Upload all files to a static host after approval. Tamil main pages are images from V4; Tamil extended names currently use English spellings pending verification. Sample music is generated in browser; replace toggle with your approved audio later. No public hosting yet.
